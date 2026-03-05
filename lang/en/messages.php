@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'login' => 'Sign In',
+    'login_title' => 'Access Your Dashboard',
+    'email' => 'Email Address',
+    'password' => 'Password',
+    'remember_me' => 'Remember Me',
+    'forgot_password' => 'Forgot Password?',
+    'dashboard' => 'Dashboard',
+    'profile' => 'Profile',
+    'logout' => 'Sign Out',
+    'settings' => 'Settings',
+    'users' => 'Users',
+    'first_name' => 'First Name',
+    'last_name' => 'Last Name',
+    'user_name' => 'Username',
+    'mobile_number' => 'Mobile Number',
+    'update_profile' => 'Update Profile',
+    'change_password' => 'Change Password',
+    'current_password' => 'Current Password',
+    'new_password' => 'New Password',
+    'confirm_password' => 'Confirm Password',
+    'save_changes' => 'Save Changes',
+    'success' => 'Operation successful!',
+];

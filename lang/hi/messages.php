@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'login' => 'लॉग इन करें',
+    'login_title' => 'अपने डैशबोर्ड तक पहुँचें',
+    'email' => 'ईमेल पता',
+    'password' => 'पासवर्ड',
+    'remember_me' => 'मुझे याद रखें',
+    'forgot_password' => 'पासवर्ड भूल गए?',
+    'dashboard' => 'डैशबोर्ड',
+    'profile' => 'प्रोफ़ाइल',
+    'logout' => 'लॉग आउट',
+    'settings' => 'सेटिंग्स',
+    'users' => 'उपयोगकर्ता',
+    'first_name' => 'पहला नाम',
+    'last_name' => 'अंतिम नाम',
+    'user_name' => 'यूज़रनेम',
+    'mobile_number' => 'मोबाइल नंबर',
+    'update_profile' => 'प्रोफ़ाइल अपडेट करें',
+    'change_password' => 'पासवर्ड बदलें',
+    'current_password' => 'वर्तमान पासवर्ड',
+    'new_password' => 'नया पासवर्ड',
+    'confirm_password' => 'पासवर्ड की पुष्टि करें',
+    'save_changes' => 'परिवर्तन सहेजें',
+    'success' => 'ऑपरेशन सफल रहा!',
+];

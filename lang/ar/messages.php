@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'login' => 'تسجيل الدخول',
+    'login_title' => 'الوصول إلى لوحة التحكم الخاصة بك',
+    'email' => 'عنوان البريد الإلكتروني',
+    'password' => 'كلمة المرور',
+    'remember_me' => 'تذكرني',
+    'forgot_password' => 'هل نسيت كلمة المرور؟',
+    'dashboard' => 'لوحة القيادة',
+    'profile' => 'الملف الشخصي',
+    'logout' => 'تسجيل الخروج',
+    'settings' => 'الإعدادات',
+    'users' => 'المستخدمين',
+    'first_name' => 'الاسم الأول',
+    'last_name' => 'الكنية',
+    'user_name' => 'اسم المستخدم',
+    'mobile_number' => 'رقم الهاتف المحمول',
+    'update_profile' => 'تحديث الملف الشخصي',
+    'change_password' => 'تغيير كلمة المرور',
+    'current_password' => 'كلمة المرور الحالية',
+    'new_password' => 'كلمة مرور جديدة',
+    'confirm_password' => 'تأكيد كلمة المرور',
+    'save_changes' => 'حفظ التغييرات',
+    'success' => 'تمت العملية بنجاح!',
+];
